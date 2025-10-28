@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="styles.css">
+  <title>HTTP for High School</title>
+</head>
+<body>
+  <!----------------- Navbar--------------------->
+    <div class="banner">
+        <div class="navbar">
+            <img src="img/logo.png" class="logo">
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="#">HTTP & HTTPS</a></li>
+              <li><a href="how-page-downloaded.html">web page download</a></li>
+              <li><a href="what-is-request.html">What is a request?</a></li>
+              <li><a href="get-vs-post.html">GET vs POST?</a></li>
+            </ul>
+        </div>
+ <!----------------- content --------------------->
+          <div class="container">
+            <div class="title">
+              <h1>Overview of HTTP & HTTPS?</h1>
+            </div>
+            <!----------------- Left side paragraph --------------------->
+            <div class="http">
+              <div class="artical">
+                <p>
+                  The Internet is built on a basic protocol called Hypertext Transfer Protocol (HTTP). This protocol
+                  defines how data is transferred between web servers and web browsers and forms the 
+                  backbone of the World Wide Web. HTTP is a client/server protocol, meaning that a client 
+                  (usually a web browser) initiates a request for a resource, and a server (the web server hosting 
+                  your website) responds with the requested data. The client then displays the received data, 
+                  such as a web page, to the user. When a user types a URL in the browser's address bar and 
+                  presses Enter, the browser sends an HTTP request to the web server hosting the website. This 
+                  request includes information such as the request type (such as GET or POST), the URL of the 
+                  requested resource, and other headers that provide further context about the request. The web 
+                  server then processes the request, retrieves the requested resources (HTML files, images, 
+                  JavaScript files, etc.), and sends an HTTP response back to the client. The response includes 
+                  the requested data and a status code that indicates whether the request was successful (for 
+                  example, a 200 OK status code) or had an error (for example, a 404 Not Found status code). 
+                  Although HTTP is the foundation of the web, it has a significant drawback: it is insecure. All 
+                  communication between client and server is sent in plain text. This means that a malicious 
+                  attacker who intercepts your traffic could read your data, including sensitive information such as 
+                  login credentials or credit card numbers.To solve this security problem, a secure version of 
+                  HTTP and HTTPS (Hypertext Transfer Protocol Secure) was developed. HTTPS uses 
+                  encryption to protect data sent between clients and servers, ensuring that no one but the 
+                  intended recipient can read the data, even if the traffic is intercepted. HTTPS uses a 
+                  combination of public key cryptography and symmetric key cryptography to establish a secure, 
+                  encrypted connection between client and server. When a client initiates an HTTPS request, the 
+                  server provides a digital certificate to verify its identity. The client then uses this certificate to 
+                  establish a secure, encrypted session, ensuring that all subsequent communications are 
+                  secure.HTTP and HTTPS are the fundamental protocols that power the modern web. HTTP 
+                  provides the basic mechanism for data transfer, and HTTPS adds an important layer of security 
+                  to protect sensitive information. Understanding these protocols is critical for anyone interested in 
+                  web development, network security, and the inner workings of the Internet.
+                </p>
+              </div>
+              <!----------------- Right side image --------------------->
+              <div class="image-section">
+                <img src="img/HTTP.jpg">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+</body>
+</html>

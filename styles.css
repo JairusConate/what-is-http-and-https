@@ -1,0 +1,237 @@
+*{
+    margin:0;
+    padding: 0;
+    font-family: Helvetica, sans-serif;
+}
+/* This is to control the backround */
+.banner{
+    width: 100%;
+    height: 100vh;
+    overflow-x: hidden;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.938),rgba(0,0,0,0.75)),url(img/Background.png);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    
+}
+/* Navbar */
+.navbar{
+    width: 85%;
+    margin: auto;
+    padding: 35px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+/* placement of the logo */
+.logo{
+    width: 90px;
+    cursor: pointer;
+}
+/* controls unordered list of items */
+.navbar ul li{
+    list-style: none;
+    display: inline-block;
+    margin: 0 20px;
+    position: relative;
+}
+/* Turns all the words in the nav bar to uppercase */
+.navbar ul li a{
+    text-decoration: none;
+    color: white;
+    text-transform: uppercase;
+}
+/* underline on navbar */
+.navbar ul li::after{
+    content: '';
+    height: 3px;
+    width: 0%;
+    background: #009688;
+    position: absolute;
+    left: 0;
+    bottom: -10px;
+    transition: 0.5s;
+}
+/* underline appears when cursour is on the word with animation */
+.navbar ul li:hover::after{
+    width: 100%;
+}
+/* style for content */
+.content{
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    text-align: center;
+    color: white;
+}
+/* style for Heading1 inside content */
+.content h1{
+    font-size: 70px;
+    margin-top: 80px;
+}
+/* style for paragraph inside content */
+.content p{
+    margin: 20px auto;
+    font-weight: 100;
+    line-height: 25px;
+}
+/* style for button */
+button{
+    width: 400px;
+    padding: 15px 0;
+    text-align: center;
+    margin: 20px 10px;
+    border-radius: 25px;
+    font-weight: bold;
+    border: 2px solid #009688;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+/* style for  */
+span{
+    background: #009688;
+    height: 100%;
+    width: 0;
+    border-radius: 25px;
+    position:absolute;
+    left: 0;
+    bottom: 0;
+    z-index: -1;
+    transition: 0.5s;
+}
+button:hover span{
+    width: 100%;
+}
+button:hover span{
+    border: none;
+}
+/* styke for the table */
+table, th, td {
+    border:1px solid rgb(255, 255, 255);
+    font-size: 14px;
+    margin: 25px auto;
+    width: 1px;
+    height: 30px;
+    text-align: left;
+    padding: 10px;
+    color: white;
+}
+/* style for grid */
+.grid-container {
+    width:85%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 40px;
+    margin:30px auto;
+}
+/* style for padding of grid-item*/
+.grid-item {
+    padding:15px 15px;
+    border-radius: 10px;
+}
+.grid-container .grid-item h1{
+    color: white;
+}
+/* style for Heading1 in title */
+.title h1{
+    text-align: center;
+    color: white;
+    font-size: 70px;
+}
+/* style for line under the title of each of the page */
+.container .title h1::after{
+    content:"";
+    height: 6px;
+    width: 300px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 6px;
+    position:relative;
+    display: block;
+    margin:auto;
+}
+/* style for the container in what-is-http & get-vs-post page */
+.http{
+    width:85%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 40px;
+    margin:30px auto;
+}
+.http .artical{
+    padding:15px 15px;
+    border-radius: 10px;
+}
+/* style for the what-is-http paragraph */
+.http .artical p{
+    margin-top: 20px;
+    font-size: 14px;
+    line-height: 1.5;
+    color:#ffffff
+}
+/* style for image */
+.image-section img{
+    width:100%;
+    height: auto;
+    border-radius: 10px;
+}
+.grid-item .artical{
+    padding:15px 15px;
+    border-radius: 10px;
+}
+/* style for paragraph in grid-item */
+.grid-item .artical p{
+    margin-top: 20px;
+    font-size: 14px;
+    line-height: 1.5;
+    color:#ffffff
+}
+/* style for the get part of the page */
+.get{
+    padding:15px 15px;
+    border-radius: 10px;
+}
+/* style for the get bullet points */
+.get ul li{
+    padding:15px 15px;
+        color: white;
+}
+/* style for the get image */
+.get img{
+    width:100%;
+    height: auto;
+    border-radius: 10px;
+}
+/* style for the post part of the page */
+.post{
+    padding:15px 15px;
+    border-radius: 10px;
+}
+/* style for the post bullet points */
+.post ul li{
+    padding:15px 15px;
+    color: white;
+}
+/* style for the post image */
+.post img{
+    width:100%;
+    height: auto;
+    border-radius: 10px;
+}
+/* style for Heading3 */
+h3{
+    color: white;
+}
+/* style for Heading1 */
+h1{
+    color: white;
+}
+/* style for paragraph */
+p{
+    color: white;
+    font-size: 14px;
+}

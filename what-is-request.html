@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="styles.css">
+  <title>HTTP for High School</title>
+</head>
+<body>
+    <!----------------- Navbar--------------------->
+    <div class="banner">
+        <div class="navbar">
+            <img src="img/logo.png" class="logo">
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="what-is-http.html">HTTP & HTTPS</a></li>
+              <li><a href="how-page-downloaded.html">web page download</a></li>
+              <li><a href="#">What is a request?</a></li>
+              <li><a href="get-vs-post.html">GET vs POST?</a></li>
+            </ul>
+        </div>
+  <!----------------- content --------------------->
+  <div class="container">
+    <div class="title">
+      <h1>What is a request</h1>
+    </div>
+        <div class="grid-container">
+          <!----------------- left side with table --------------------->
+          <div class="grid-item">
+            <h1 align="center">HTTP Response Status Code</h1>
+            <table style="width:60%">
+              <tr>
+                <th>Status Code</th>
+                <th>Action</th>
+                <th style="width:70%">Description</th>
+              </tr>
+              <tr>
+                <td>200</td>
+                <td>Ok</td>
+                <td>Succesfully retrieved resource</td>
+              </tr>
+              <tr>
+                <td>201</td>
+                <td>Created</td>
+                <td>A new resource was created</td>
+              </tr>
+              <tr>
+                <td>204</td>
+                <td>No Content</td>
+                <td>Request has nothing to return</td>
+              </tr>
+              <tr>
+                <td>301/302</td>
+                <td>Moved</td>
+                <td>Moved to another location(redirect)</td>
+              </tr>
+              <tr>
+                <td>400</td>
+                <td>Bad Request</td>
+                <td>Invalid request / syntax error</td>
+              </tr>
+              <tr>
+                <td>401/403</td>
+                <td>Unauthorized</td>
+                <td>Authentication faild / Access denied</td>
+              </tr>
+              <tr>
+                <td>404</td>
+                <td>Not Found</td>
+                <td>Invalid resource was requested</td>
+              </tr>
+              <tr>
+                <td>409</td>
+                <td>Conflic</td>
+                <td>Conflict was detected, e.g. duplicated email</td>
+              </tr>
+              <tr>
+                <td>500/503</td>
+                <td>Server Error</td>
+                <td>Internal server error / Service unavaliable</td>
+              </tr>
+            </table>
+          </div>
+          <!----------------- right side --------------------->
+          <div class="grid-item">
+            <!----------------- paragraph 1 --------------------->
+            <div class="artical">
+              <p>
+                When a web server processes an HTTP request, it responds with a status code that indicates 
+                the result of the request. Although there are many possible status codes, some of the most 
+                common and important status codes can be shown on the table on the right. Understanding the 
+                structure of HTTP requests and the common error codes that can be returned is important for 
+                web developers and anyone using web-based applications. By understanding how to interpret 
+                and respond to these requests and errors, developers can build more robust and user-friendly 
+                web applications that provide a seamless experience for users.
+              </p>
+            </div>
+            <!----------------- image --------------------->
+            <div class="image-section">
+              <img src="img/Request.jpg">
+            </div>
+            <!----------------- paragraph 2 --------------------->
+            <div class="artical">
+              <p>
+                Different HTTP request methods are used for different purposes in web communications. The 
+                GET method is used to retrieve a specified resource, such as a list or a single item, from the 
+                server. If there are no errors, the server returns a representation of the requested resource, 
+                typically in XML or JSON format. GET requests are typically used to download web pages, 
+                stylesheets, scripts, documentation, and other resources from websites. This method is 
+                considered safe and idempotent, and does not change the state of server-side resources. In 
+                contrast, the POST method is used to create new resources on the server. For example, when a 
+                user logs into a website, login credentials are typically sent to the server using a POST request, 
+                which authenticates the user and changes server state. The DELETE method is used to remove 
+                existing resources from the server. An example is deleting an item from a shopping cart in an 
+                e-commerce application. The PATCH method is used to update a partial representation of an 
+                existing resource on the server. This allows for more efficient updates by submitting only the 
+                necessary changes rather than replacing the entire resource. Finally, the HEAD method 
+                retrieves the resource's headers, not the resource itself. This is rarely used, but is useful for 
+                checking server-side changes.
+              </p>
+            </div>
+          </div>
+        </div>
+    </div>
+  </div>
+</body>
+</html>

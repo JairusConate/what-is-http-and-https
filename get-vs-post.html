@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="styles.css">
+  <title>HTTP for High School</title>
+</head>
+<body>
+    <!----------------- Navbar--------------------->
+    <div class="banner">
+        <div class="navbar">
+            <img src="img/logo.png" class="logo">
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="what-is-http.html">HTTP & HTTPS</a></li>
+              <li><a href="how-page-downloaded.html">web page download</a></li>
+              <li><a href="what-is-request.html">What is a request?</a></li>
+              <li><a href="#">GET vs POST?</a></li>
+            </ul>
+        </div>
+    <!----------------- content --------------------->
+      <div class="http">
+        <!----------------- left side --------------------->
+        <div class="get">
+          <h1 align="center">Get</h1>
+          <h3>Retrieving Data:</h3>
+          <ul>
+            <li>GET requests are primarily used to retrieve data from the server, such as retrieving a list of products, 
+              retrieving user profile information, or retrieving specific resources.</li>
+          </ul>
+          <h3>Safe and Idempotent:</h3>
+          <ul>
+            <li>GET requests are considered safe and idempotent. That is, multiple 
+              identical GET requests should have the same effect as a single request. This makes it suitable 
+            </li>
+          </ul>
+          <h3>URL-based parameters:</h3>
+          <ul>
+            <li>Parameters for GET requests are included in the URL, which has several benefits. Easier to cache: 
+              URL-based parameters make GET requests easier to cache because the response can be saved and reused 
+              in subsequent identical requests. Easier to bookmark and share: URL-based parameters also make it 
+              easier to bookmark and share GET requests because the full context of the request is included in the 
+              URL. Limited request body: However, the amount of data that can be transferred in a GET request is 
+              relatively small, because URLs are typically limited in length and parameters must be included in the 
+              URL query string.
+            </li>
+          </ul>
+          <h3>Security Note</h3>
+          <ul>
+            <li>Because parameters are visible in the URL, avoid using GET requests with sensitive data that could
+               easily be exposed in browser history, server logs, or referrer headers.
+            </li>
+          </ul>
+          <h3>Examples of when to use GET requests:</h3>
+          <ul>
+            <li>searching, filtering, retrieving information, and other operations that do not change data on the server.
+            </li>
+          </ul>
+          <!----------------- image --------------------->
+          <img src="img/Get.jpg">
+        </div>
+      <!----------------- Right side --------------------->
+        <div class="post">
+          <h1 align="center">Post</h1>
+          <h3>Sending data:</h3>
+          <ul>
+            <li>POST requests are used to send data to the server to create, update, or delete resources.</li>
+          </ul>
+          <h3>Larger request body: </h3>
+          <ul>
+            <li>The request body of a POST request can be larger because the data is included in the request 
+              body instead of in the URL. This makes it more suitable for transmitting large amounts of data. 
+            </li>
+          </ul>
+          <h3>Security benefits:</h3>
+          <ul>
+            <li>POST requests provide more security than GET requests because request parameters are not 
+              visible in the URL. This makes it better suited for handling sensitive information such as 
+              login credentials and payment details.
+            </li>
+          </ul>
+          <h3>Non-idempotent operations: </h3>
+          <ul>
+            <li>POST requests do not need to be safe or idempotent, as the server may perform operations 
+              that modify server-side data. This allows more complex operations such as creating, updating,
+               and deleting resources on the server. 
+            </li>
+          </ul>
+          <h3>Examples of when to use POST requests:</h3>
+          <ul>
+            <li>submitting forms, uploading files, creating new resources, updating existing records, and 
+              other operations that may change data on the server.
+            </li>
+          </ul>
+          <p>
+            Although these guidelines are generally followed, be aware that there may be exceptions or 
+            specific use cases where the choice between GET and POST depends on the application requirements 
+            and server implementation. Factors such as API design, resource semantics, and security concerns 
+            can influence the appropriate HTTP method to use.
+          </p>
+          <!----------------- image --------------------->
+          <img src="img/Post.jpg">
+        </div>
+      </div>
+    </div>
+
+</body>
+</html>
